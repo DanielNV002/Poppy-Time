@@ -1,0 +1,48 @@
+.btn {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  font-family: inherit;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    transform: scale(0.97);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &--full {
+    width: 100%;
+  }
+
+  // 🔹 Sizes
+  &--sm {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+
+  &--md {
+    padding: 10px 18px;
+    font-size: 16px;
+  }
+
+  &--lg {
+    padding: 14px 24px;
+    font-size: 18px;
+  }
+
+  // 🔹 Variants
+  &--primary {
+    background: var(--color-background-boton);
+    color: var(--blanco);
+  }
+}
