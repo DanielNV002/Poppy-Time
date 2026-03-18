@@ -7,7 +7,7 @@ import { formatDate } from "../utils/date";
 import "./Home.scss";
 
 export default function Home() {
-  const { entries, setDayStatus } = useEntries();
+  const { entries, setDayStatus, clearDayStatus } = useEntries();
   const [selectedDate, setSelectedDate] = useState(new Date());
   const [isModalOpen, setIsModalOpen] = useState(false);
 
@@ -29,10 +29,18 @@ export default function Home() {
       <TodayModal
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
-        onSelect={(went) => setDayStatus(formatDate(selectedDate), went)}
+        onSelect={(went) => {
+          const date = formatDate(selectedDate);
+
+          if (went === null) {
+            clearDayStatus(date); // ← limpia el día
+          } else {
+            setDayStatus(date, went); // ← guarda true/false
+          }
+        }}
       />
 
-      <div className="extra-section">Zona futura</div>
+      {/* <div className="extra-section">Zona futura</div> */}
     </div>
   );
 }

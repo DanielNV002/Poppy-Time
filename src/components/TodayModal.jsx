@@ -32,9 +32,20 @@ export default function TodayModal({ isOpen, onClose, onSelect }) {
           </button>
         </div>
 
-        <button className="btn-close" onClick={onClose}>
-          Cancelar
-        </button>
+        <div className="modal-buttons-2">
+          <button
+            className="btn-clear"
+            onClick={() => {
+              onSelect(null);
+              onClose();
+            }}
+          >
+            Limpiar selección
+          </button>
+          <button className="btn-close" onClick={onClose}>
+            Cancelar
+          </button>
+        </div>
       </div>
     </div>
   );

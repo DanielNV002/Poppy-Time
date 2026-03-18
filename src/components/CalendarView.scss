@@ -10,6 +10,10 @@
     background-color: var(--blanco);
   }
 
+  .react-calendar__tile {
+    padding: 20px 0 !important; /* aumenta la altura de cada día */
+  }
+
   .react-calendar__navigation button {
     color: var(--negro);
   }

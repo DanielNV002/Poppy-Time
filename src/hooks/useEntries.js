@@ -29,5 +29,13 @@ export function useEntries() {
     }));
   }
 
-  return { entries, setDayStatus };
+  function clearDayStatus(dateString) {
+    setEntries((prev) => {
+      const updated = { ...prev };
+      delete updated[dateString]; // ← elimina el día por completo
+      return updated;
+    });
+  }
+
+  return { entries, setDayStatus, clearDayStatus };
 }
