@@ -9,7 +9,8 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --rojo: red;
+  --rojo: rgb(230, 0, 0);
+  --naranja: rgb(236, 145, 0);
   --verde: rgb(0, 160, 0);
   --azul: blue;
   --amarillo: yellow;
@@ -19,11 +20,11 @@
   --background-app: #242424;
   --color-background: rgb(212, 157, 176);
   --color-text: rgb(255, 255, 255);
-  --color-nowday:rgb(255, 110, 238);
-  --color-selectedDate:rgb(141, 0, 96);
+  --color-nowday: rgb(255, 110, 238);
+  --color-selectedDate: rgb(141, 0, 96);
 
-  --background-blur-modal:rgba(0, 0, 0, 0.45);
-  --color-border-modal:rgb(141, 0, 96);
+  --background-blur-modal: rgba(0, 0, 0, 0.45);
+  --color-border-modal: rgb(141, 0, 96);
 
-  --color-background-boton:rgb(171, 0, 100);
+  --color-background-boton: rgb(171, 0, 100);
 }

@@ -19,7 +19,11 @@ export default function CalendarView({ entries, selectedDate, onSelectDate }) {
             return (
               <span
                 className={`day-dot ${
-                  entry.went ? "day-dot--green" : "day-dot--red"
+                  entry.went === true
+                    ? "day-dot--green"
+                    : entry.went === false
+                    ? "day-dot--red"
+                    : "day-dot--orange"
                 }`}
               />
             );

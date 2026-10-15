@@ -47,17 +47,21 @@
     position: absolute;
     top: 2px;
     right: 2px;
-    width: 10px;
-    height: 10px;
+    width: 13px;
+    height: 13px;
     border-radius: 50%;
   }
 
   .day-dot--green {
-    background: #4caf50;
+    background: var(--verde);
+  }
+
+  .day-dot--orange {
+    background: var(--naranja);
   }
 
   .day-dot--red {
-    background: #f44336;
+    background: var(--rojo);
   }
 
   .react-calendar__tile--active {

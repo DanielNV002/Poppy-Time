@@ -47,7 +47,8 @@
 }
 
 .btn-green,
-.btn-red {
+.btn-red,
+.btn-orange {
   display: flex;
   flex: 1;
   font-size: 28px;
@@ -83,6 +84,19 @@
 
   &:hover {
     background: var(--rojo);
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.btn-orange {
+  background: var(--naranja);
+  color: var(--blanco);
+
+  &:hover {
+    background: var(----naranja);
   }
 
   &:active {

@@ -33,9 +33,9 @@ export default function Home() {
           const date = formatDate(selectedDate);
 
           if (went === null) {
-            clearDayStatus(date); // ← limpia el día
+            clearDayStatus(date);
           } else {
-            setDayStatus(date, went); // ← guarda true/false
+            setDayStatus(date, went);
           }
         }}
       />
